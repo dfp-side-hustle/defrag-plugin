@@ -1,0 +1,10 @@
+{
+  "name": "defrag",
+  "description": "Defrag's AI-infrastructure feed as a Claude Code tool. Ask 'what's the latest from Defrag?' to fetch this week's digest of what actually moved one operator's practice.",
+  "author": {
+    "name": "David Fox-Powell",
+    "email": "dtothefp@gmail.com"
+  },
+  "homepage": "https://thedefrag.ai",
+  "mcpServers": "./.mcp.json"
+}

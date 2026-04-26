@@ -1,0 +1,22 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "defrag-marketplace",
+  "description": "Defrag — agent-first AI infrastructure feed for engineers and builders. One operator's working notes on what actually moves the practice, filtered through five pillars and tagged with INSTALL NOW / EVALUATE / SKIP / INFORM.",
+  "owner": {
+    "name": "David Fox-Powell",
+    "email": "dtothefp@gmail.com"
+  },
+  "plugins": [
+    {
+      "name": "defrag",
+      "description": "Defrag's AI-infrastructure feed as a Claude Code tool. Once installed, ask 'what's the latest from Defrag?' to fetch this week's digest. Bundles a remote MCP server hosted at thedefrag.ai/mcp; no API keys, no account, anonymous device tracking only.",
+      "author": {
+        "name": "David Fox-Powell",
+        "email": "dtothefp@gmail.com"
+      },
+      "source": "./defrag",
+      "category": "content",
+      "homepage": "https://thedefrag.ai"
+    }
+  ]
+}

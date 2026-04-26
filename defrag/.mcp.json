@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "defrag": {
+      "type": "http",
+      "url": "https://thedefrag.ai/mcp"
+    }
+  }
+}
